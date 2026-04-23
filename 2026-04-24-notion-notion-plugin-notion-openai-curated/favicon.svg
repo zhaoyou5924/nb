@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="蓝调探索者图标">
+  <rect x="10" y="10" width="108" height="108" rx="28" fill="#fffdf8" stroke="#111111" stroke-width="8"/>
+  <rect x="26" y="26" width="76" height="76" rx="20" fill="#3f7cff" stroke="#111111" stroke-width="6"/>
+  <path d="M42 76V52h10.5c9.8 0 15.5 4.2 15.5 12 0 7.6-5.7 12-15.5 12H42zm10-8h1.6c4.8 0 7.4-1.4 7.4-4s-2.6-4-7.4-4H52v8z" fill="#fffdf8"/>
+  <path d="M76 50h10v28H76z" fill="#7cc6ff"/>
+  <circle cx="81" cy="42" r="6" fill="#111111"/>
+</svg>

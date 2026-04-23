@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>个人网站 | 蓝调探索者</title>
+  <meta name="theme-color" content="#3f7cff">
+  <meta
+    name="description"
+    content="一个带有首页、关于我、文章、作品、项目、人生探索地与留言板的响应式个人网站。"
+  >
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="个人网站 | 蓝调探索者">
+  <meta
+    property="og:description"
+    content="一个带有首页、关于我、文章、作品、项目、人生探索地与留言板的响应式个人网站。"
+  >
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="个人网站 | 蓝调探索者">
+  <meta
+    name="twitter:description"
+    content="一个带有首页、关于我、文章、作品、项目、人生探索地与留言板的响应式个人网站。"
+  >
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;800;900&family=Space+Grotesk:wght@500;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <nav class="top-nav card-outline">
+        <a href="#home" class="nav-link is-active">首页</a>
+        <a href="#about" class="nav-link">关于我</a>
+        <a href="#articles" class="nav-link">我的文章</a>
+        <a href="#works" class="nav-link">我的作品</a>
+        <a href="#projects" class="nav-link">我的项目</a>
+        <a href="#journey" class="nav-link">我的人生探索地</a>
+        <a href="#guestbook" class="nav-link">留言板</a>
+        <button class="nav-toggle" type="button" aria-label="展开导航">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+      <div class="mobile-drawer card-outline" id="mobileDrawer">
+        <a href="#home" class="drawer-link">首页</a>
+        <a href="#about" class="drawer-link">关于我</a>
+        <a href="#articles" class="drawer-link">我的文章</a>
+        <a href="#works" class="drawer-link">我的作品</a>
+        <a href="#projects" class="drawer-link">我的项目</a>
+        <a href="#journey" class="drawer-link">我的人生探索地</a>
+        <a href="#guestbook" class="drawer-link">留言板</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">PERSONAL WEBSITE / DIGITAL NOTEBOOK / BLUE TONE</p>
+          <h1 class="hero-title">
+            我把
+            <span class="highlight highlight-blue">生活、作品与思考</span>
+            做成一个
+            <span class="highlight highlight-cyan">有棱角的个人站</span>
+          </h1>
+          <p class="hero-description">
+            参考你给的视觉风格，我把整站做成了带有厚描边、卡片阴影、贴纸标题和浅网格背景的个人主页。
+            它既像一本数字 zine，也像一个能持续生长的个人档案馆。
+          </p>
+          <div class="hero-actions">
+            <a class="primary-btn" href="#about">先认识我</a>
+            <a class="secondary-btn" href="#journey">看人生探索地</a>
+          </div>
+          <div class="stats-grid">
+            <article class="stat-card accent-blue">
+              <span class="stat-number">07</span>
+              <span class="stat-label">核心栏目</span>
+            </article>
+            <article class="stat-card accent-cyan">
+              <span class="stat-number">∞</span>
+              <span class="stat-label">持续更新</span>
+            </article>
+            <article class="stat-card accent-slate">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">响应式适配</span>
+            </article>
+          </div>
+        </div>
+
+        <aside class="hero-visual card-outline">
+          <div class="visual-tag">BLUEPRINT MODE</div>
+          <div class="avatar-frame">
+            <div class="avatar-circle">
+              <div class="avatar-inner">ME</div>
+            </div>
+          </div>
+          <div class="visual-copy">
+            <h2>把热爱做成可浏览的形状</h2>
+            <p>白天工作，晚上创作；记录、拆解、表达、发布，再继续探索。</p>
+          </div>
+          <ul class="signal-list">
+            <li>文章：记录洞察与表达</li>
+            <li>作品：展示视觉与内容创作</li>
+            <li>项目：沉淀产品与技术实践</li>
+          </ul>
+        </aside>
+      </section>
+
+      <section class="section" id="about">
+        <div class="section-heading">
+          <h2>关于我 <span class="highlight highlight-ink">About Me</span></h2>
+          <p>一个偏爱秩序、表达和长期主义的人，喜欢把复杂事情讲清楚，也喜欢把灵感做成作品。</p>
+        </div>
+        <div class="about-grid">
+          <article class="info-card large card-outline">
+            <div class="card-kicker">PROFILE</div>
+            <h3>产品思维 + 创作表达 + 长线探索</h3>
+            <p>
+              我希望这个网站不只是简历的展示页，而是一张动态的人生地图。它会记录我做过的项目、写过的文章、
+              公开发布的作品，以及那些正在慢慢变清晰的人生方向。
+            </p>
+            <div class="chip-row">
+              <span class="chip">产品经理视角</span>
+              <span class="chip">内容创作</span>
+              <span class="chip">视觉审美</span>
+              <span class="chip">AI 协作</span>
+            </div>
+          </article>
+          <article class="info-card card-outline">
+            <div class="card-kicker">FOCUS</div>
+            <ul class="bullet-list">
+              <li>把复杂信息梳理成容易理解的结构</li>
+              <li>用更有个性的视觉方式呈现内容</li>
+              <li>让创作、产品与个人成长互相增益</li>
+            </ul>
+          </article>
+          <article class="info-card card-outline">
+            <div class="card-kicker">NOW</div>
+            <p>最近在持续建设个人表达体系，也在尝试把想法产品化，让更多灵感有落地的出口。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="articles">
+        <div class="section-heading">
+          <h2>我的文章 <span class="highlight highlight-blue">The Journal</span></h2>
+          <p>写那些值得被留下来的感受、认知和观察。</p>
+        </div>
+        <div class="content-grid article-grid">
+          <article class="content-card feature-card card-outline">
+            <div class="content-meta">
+              <span class="badge">随笔</span>
+              <span>2026.04</span>
+            </div>
+            <h3>关于表达、边界感与长期成长的一些中场笔记</h3>
+            <p>记录如何在高强度工作与持续创作之间，建立属于自己的节奏感。</p>
+            <a href="#guestbook" class="inline-link">读完聊聊</a>
+          </article>
+          <article class="content-card card-outline">
+            <div class="content-meta">
+              <span class="badge badge-alt">观察</span>
+              <span>2026.03</span>
+            </div>
+            <h3>为什么“风格感”是个人网站最重要的记忆点</h3>
+            <p>从视觉语言、版式张力到品牌感，拆解一个站点为什么会“被记住”。</p>
+          </article>
+          <article class="content-card card-outline">
+            <div class="content-meta">
+              <span class="badge">日志</span>
+              <span>2026.01</span>
+            </div>
+            <h3>我开始认真搭建自己的数字花园</h3>
+            <p>不是为了堆砌信息，而是为了把自己的人生脉络变得清晰可见。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="works">
+        <div class="section-heading">
+          <h2>我的作品 <span class="highlight highlight-cyan">Selected Works</span></h2>
+          <p>这里放的是更偏公开表达和视觉呈现的内容。</p>
+        </div>
+        <div class="content-grid works-grid">
+          <article class="media-card card-outline accent-blue">
+            <div class="media-thumb">作品 01</div>
+            <div class="media-body">
+              <h3>系列内容封面设计</h3>
+              <p>统一视觉识别、延展封面模板与主标题结构，让内容一眼就有辨识度。</p>
+            </div>
+          </article>
+          <article class="media-card card-outline accent-cyan">
+            <div class="media-thumb">作品 02</div>
+            <div class="media-body">
+              <h3>短视频脚本与栏目规划</h3>
+              <p>从选题框架、表达节奏到封面语言，形成更完整的内容产品感。</p>
+            </div>
+          </article>
+          <article class="media-card card-outline accent-slate">
+            <div class="media-thumb">作品 03</div>
+            <div class="media-body">
+              <h3>个人品牌视觉实验</h3>
+              <p>把“有趣但不幼稚、锋利但不冷硬”的气质做成稳定的视觉系统。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-heading">
+          <h2>我的项目 <span class="highlight highlight-ink">Project Lab</span></h2>
+          <p>这里更偏产品化、工具化和长期建设中的项目。</p>
+        </div>
+        <div class="project-stack">
+          <article class="project-card card-outline">
+            <div>
+              <div class="content-meta">
+                <span class="badge">项目 #001</span>
+                <span>进行中</span>
+              </div>
+              <h3>个人网站系统化升级</h3>
+              <p>将主页、内容归档、项目展示和留言互动整合进统一的品牌视觉中。</p>
+            </div>
+            <span class="project-mark">01</span>
+          </article>
+          <article class="project-card card-outline">
+            <div>
+              <div class="content-meta">
+                <span class="badge badge-alt">项目 #002</span>
+                <span>规划中</span>
+              </div>
+              <h3>文章库与标签检索</h3>
+              <p>支持按主题、时间线和关键词进行查找，让内容积累真正变成资产。</p>
+            </div>
+            <span class="project-mark">02</span>
+          </article>
+          <article class="project-card card-outline">
+            <div>
+              <div class="content-meta">
+                <span class="badge">项目 #003</span>
+                <span>概念验证</span>
+              </div>
+              <h3>数字人生探索地图</h3>
+              <p>把成长路径、重要节点和未来计划，用更有仪式感的方式可视化展示。</p>
+            </div>
+            <span class="project-mark">03</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="journey">
+        <div class="section-heading">
+          <h2>我的人生探索地 <span class="highlight highlight-blue">Life Timeline</span></h2>
+          <p>参考你给的时间轴视觉，做成更适合个人站叙事的蓝调版本。</p>
+        </div>
+        <div class="timeline card-outline">
+          <div class="timeline-line"></div>
+          <article class="timeline-item timeline-left accent-blue">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-date">2026.04</span>
+              <h3>正式搭建个人网站</h3>
+              <p>把内容、作品、项目和探索方向统一收进一个可持续更新的数字空间。</p>
+            </div>
+          </article>
+          <article class="timeline-item timeline-right accent-cyan">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-date">2026.02</span>
+              <h3>开始打磨个人视觉语言</h3>
+              <p>尝试把偏 editorial、偏卡片、偏贴纸式的风格应用到自己的长期表达里。</p>
+            </div>
+          </article>
+          <article class="timeline-item timeline-left accent-slate">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-date">2025.11</span>
+              <h3>重建创作节奏</h3>
+              <p>从零散记录转为系统输出，让表达不再只是偶发，而是稳定积累。</p>
+            </div>
+          </article>
+          <article class="timeline-item timeline-right accent-blue">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-date">2025.05</span>
+              <h3>开始把灵感做成可运行项目</h3>
+              <p>从想法到原型，再到可以展示给别人看的成品，形成越来越完整的闭环。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="guestbook">
+        <div class="section-heading">
+          <h2>留言板 <span class="highlight highlight-cyan">Guestbook</span></h2>
+          <p>这个区域给未来的互动留位置，也让网站更像一个真实在生长的空间。</p>
+        </div>
+        <div class="guestbook-grid">
+          <form class="guestbook-form card-outline">
+            <label>
+              <span>你的名字</span>
+              <input type="text" placeholder="怎么称呼你？">
+            </label>
+            <label>
+              <span>你的留言</span>
+              <textarea rows="6" placeholder="留一句话、一个想法，或者一个合作灵感。"></textarea>
+            </label>
+            <button type="button" class="primary-btn">发送留言</button>
+          </form>
+          <div class="guestbook-notes">
+            <article class="note-card card-outline">
+              <span class="badge">来自访客</span>
+              <p>你的站点很有记忆点，尤其是标题和时间轴的处理，期待看到更多文章。</p>
+            </article>
+            <article class="note-card card-outline">
+              <span class="badge badge-alt">未来合作</span>
+              <p>如果你也在做个人表达、内容产品或数字花园，也许我们会聊得来。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
